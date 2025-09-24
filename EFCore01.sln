@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EFCore01", "EFCore01\EFCore01.csproj", "{BF99B249-9EFD-47CC-B047-1BB5433B28FB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EFCore_Assignment", "EFCore_Assignment\EFCore_Assignment.csproj", "{CEA16916-1A78-488A-A023-1C91FCB1AD37}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF99B249-9EFD-47CC-B047-1BB5433B28FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF99B249-9EFD-47CC-B047-1BB5433B28FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF99B249-9EFD-47CC-B047-1BB5433B28FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF99B249-9EFD-47CC-B047-1BB5433B28FB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CEA16916-1A78-488A-A023-1C91FCB1AD37}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CEA16916-1A78-488A-A023-1C91FCB1AD37}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CEA16916-1A78-488A-A023-1C91FCB1AD37}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CEA16916-1A78-488A-A023-1C91FCB1AD37}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2995AAF9-DE1D-49A5-BBE6-CE1EFA17CE0C}
+	EndGlobalSection
+EndGlobal
